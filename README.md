@@ -1,3 +1,4 @@
+https://portfoliox3.netlify.app/
 # 🧩 Rubik's Cube Developer Portfolio
 
 A modern interactive developer portfolio inspired by the logic and elegance of a Rubik's Cube.
